@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "silentgear"
+    }
+  ],
+  "type": "silentgear:gear_crafting",
+  "category": "misc",
+  "ingredients": [
+    {
+      "type": "silentgear:blueprint",
+      "gear_type": "silentgear:ring",
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "categories": [
+        "metal",
+        "crude"
+      ],
+      "gear_type": "silentgear:curio",
+      "not_categories": [
+        "casting",
+        "infusing"
+      ],
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "categories": [
+        "metal",
+        "crude"
+      ],
+      "gear_type": "silentgear:curio",
+      "not_categories": [
+        "casting",
+        "infusing"
+      ],
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:part_type",
+      "part_type": "silentgear:setting"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentgear:ring"
+  }
+}

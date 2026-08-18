@@ -1,0 +1,22 @@
+{
+  "type": "hephaestus:alloying",
+  "inputs": [
+    {
+      "amount": 90,
+      "id": "hephaestus_sg:molten_tyrian_steel"
+    },
+    {
+      "amount": 90,
+      "id": "hephaestus:molten_netherite"
+    },
+    {
+      "amount": 90,
+      "id": "hephaestus:molten_ancient_debris"
+    }
+  ],
+  "output": {
+    "amount": 90,
+    "id": "hephaestus_sg:molten_uru_metal"
+  },
+  "temperature": 2000
+}

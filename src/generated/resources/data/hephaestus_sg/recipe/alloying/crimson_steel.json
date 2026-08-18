@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "silentgear"
+    }
+  ],
+  "type": "hephaestus:alloying",
+  "inputs": [
+    {
+      "amount": 810,
+      "id": "hephaestus_sg:molten_crimson_iron"
+    },
+    {
+      "amount": 200,
+      "id": "hephaestus:molten_blaze"
+    },
+    {
+      "amount": 100,
+      "id": "hephaestus:molten_magma_cream"
+    }
+  ],
+  "output": {
+    "amount": 90,
+    "id": "hephaestus_sg:molten_crimson_steel"
+  },
+  "temperature": 1600
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hephaestus_sg:item/silentgear/excavator_head_cast"
+  }
+}

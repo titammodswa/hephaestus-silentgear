@@ -1,0 +1,84 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "silentgear"
+    }
+  ],
+  "type": "silentgear:compound_part",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "type": "silentgear:blueprint",
+      "gear_type": "silentgear:leggings",
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentgear:leggings",
+      "not_categories": [
+        "casting",
+        "infusing"
+      ],
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentgear:leggings",
+      "not_categories": [
+        "casting",
+        "infusing"
+      ],
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentgear:leggings",
+      "not_categories": [
+        "casting",
+        "infusing"
+      ],
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentgear:leggings",
+      "not_categories": [
+        "casting",
+        "infusing"
+      ],
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentgear:leggings",
+      "not_categories": [
+        "casting",
+        "infusing"
+      ],
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentgear:leggings",
+      "not_categories": [
+        "casting",
+        "infusing"
+      ],
+      "part_type": "silentgear:main"
+    },
+    {
+      "type": "silentgear:material",
+      "gear_type": "silentgear:leggings",
+      "not_categories": [
+        "casting",
+        "infusing"
+      ],
+      "part_type": "silentgear:main"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentgear:legging_plates"
+  }
+}

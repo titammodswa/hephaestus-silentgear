@@ -1,0 +1,16 @@
+{
+  "type": "hephaestus:melting",
+  "fuel": {
+    "amount": 50,
+    "id": "hephaestus:molten_blaze"
+  },
+  "ingredient": {
+    "tag": "c:nuggets/uru_metal"
+  },
+  "result": {
+    "amount": 10,
+    "id": "hephaestus_sg:molten_uru_metal"
+  },
+  "temperature": 2000,
+  "time": 100
+}

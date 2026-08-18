@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.titammods.hephaestussg.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TableBlockEntityMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

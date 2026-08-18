@@ -1,0 +1,9 @@
+{
+  "type": "hephaestus:casting_basin",
+  "input": {
+    "amount": 810,
+    "id": "hephaestus_sg:molten_uru_metal"
+  },
+  "result": "hephaestus_sg:uru_metal_block",
+  "time": 120
+}

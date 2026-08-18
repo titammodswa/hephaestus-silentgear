@@ -1,0 +1,5 @@
+{
+  "parent": "neoforge:item/bucket",
+  "fluid": "hephaestus_sg:molten_uru_metal",
+  "loader": "neoforge:fluid_container"
+}

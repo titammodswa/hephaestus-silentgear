@@ -1,0 +1,133 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "silentgear"
+    }
+  ],
+  "type": "silentgear:compound_part",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "type": "silentgear:blueprint",
+      "gear_type": "silentgear:chestplate",
+      "part_type": "silentgear:main"
+    },
+    [
+      {
+        "item": "silentgear:alloy_ingot"
+      },
+      {
+        "item": "silentgear:crude_alloy"
+      },
+      {
+        "item": "silentgear:super_alloy"
+      },
+      {
+        "item": "silentgear:hybrid_gem"
+      }
+    ],
+    [
+      {
+        "item": "silentgear:alloy_ingot"
+      },
+      {
+        "item": "silentgear:crude_alloy"
+      },
+      {
+        "item": "silentgear:super_alloy"
+      },
+      {
+        "item": "silentgear:hybrid_gem"
+      }
+    ],
+    [
+      {
+        "item": "silentgear:alloy_ingot"
+      },
+      {
+        "item": "silentgear:crude_alloy"
+      },
+      {
+        "item": "silentgear:super_alloy"
+      },
+      {
+        "item": "silentgear:hybrid_gem"
+      }
+    ],
+    [
+      {
+        "item": "silentgear:alloy_ingot"
+      },
+      {
+        "item": "silentgear:crude_alloy"
+      },
+      {
+        "item": "silentgear:super_alloy"
+      },
+      {
+        "item": "silentgear:hybrid_gem"
+      }
+    ],
+    [
+      {
+        "item": "silentgear:alloy_ingot"
+      },
+      {
+        "item": "silentgear:crude_alloy"
+      },
+      {
+        "item": "silentgear:super_alloy"
+      },
+      {
+        "item": "silentgear:hybrid_gem"
+      }
+    ],
+    [
+      {
+        "item": "silentgear:alloy_ingot"
+      },
+      {
+        "item": "silentgear:crude_alloy"
+      },
+      {
+        "item": "silentgear:super_alloy"
+      },
+      {
+        "item": "silentgear:hybrid_gem"
+      }
+    ],
+    [
+      {
+        "item": "silentgear:alloy_ingot"
+      },
+      {
+        "item": "silentgear:crude_alloy"
+      },
+      {
+        "item": "silentgear:super_alloy"
+      },
+      {
+        "item": "silentgear:hybrid_gem"
+      }
+    ],
+    [
+      {
+        "item": "silentgear:alloy_ingot"
+      },
+      {
+        "item": "silentgear:crude_alloy"
+      },
+      {
+        "item": "silentgear:super_alloy"
+      },
+      {
+        "item": "silentgear:hybrid_gem"
+      }
+    ]
+  ],
+  "result": {
+    "count": 1,
+    "id": "silentgear:chestplate_plates"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "hephaestus:casting_table",
+  "cast": {
+    "item": "hephaestus:ingot_cast"
+  },
+  "cooling_time": 60,
+  "fluid": {
+    "amount": 90,
+    "id": "hephaestus_sg:molten_uru_metal"
+  },
+  "result": "hephaestus_sg:uru_metal_ingot"
+}
